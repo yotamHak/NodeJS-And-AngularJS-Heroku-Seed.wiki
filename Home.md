@@ -15,3 +15,4 @@ So I've decided to start from scratch and build one myself,
 
 * [Getting Started](https://github.com/yotamHak/myBareboneApp/wiki/Getting-Started)
 * [Linking Database](https://github.com/yotamHak/myBareboneApp/wiki/Linking-Database)
+* [Commiting To Heroku](https://github.com/yotamHak/myBareboneApp/wiki/Commiting-to-Heroku)
