@@ -11,7 +11,7 @@ So I've decided to start from scratch and build one myself,
 * JQuery
 * Bootstrap
 
-This is what I came up with, Enjoy!
+**Enjoy!**
 
 * [Getting Started](https://github.com/yotamHak/myBareboneApp/wiki/Getting-Started)
 * [Linking Database](https://github.com/yotamHak/myBareboneApp/wiki/Linking-Database)
