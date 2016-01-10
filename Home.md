@@ -1,4 +1,4 @@
-Welcome to the myBareboneApp wiki!
+## Welcome to the myBareboneApp wiki!
 
 I've tried to find a good barebone app with NodeJS and AngularJS ready for heroku and I didn't find a good one,
 
